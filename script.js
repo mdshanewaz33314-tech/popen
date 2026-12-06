@@ -379,6 +379,34 @@
     }).observe(hero);
   }
 
+  function setupGamesModal() {
+    const openBtn = document.getElementById("play-games-btn");
+    const modal = document.getElementById("games-modal");
+    const closeBtn = document.getElementById("games-modal-close");
+    if (!openBtn || !modal || !closeBtn) return;
+
+    function openModal() {
+      modal.hidden = false;
+      closeBtn.focus({ preventScroll: true });
+    }
+
+    function closeModal() {
+      modal.hidden = true;
+      openBtn.focus({ preventScroll: true });
+    }
+
+    openBtn.addEventListener("click", openModal);
+    closeBtn.addEventListener("click", closeModal);
+    modal.addEventListener("click", (event) => {
+      if (event.target === modal) closeModal();
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && !modal.hidden) closeModal();
+    });
+  }
+
+
+  
   // SECTION 5 — Story cover images: retry, stall recovery, placeholder
   // The placeholder art lives in CSS (--cover-placeholder), so a cover that is slow or has failed
   // never leaves a blank box. This code keeps trying to get the real image.
@@ -559,6 +587,7 @@
     refreshReveal(document);
     setupScrollSpy();
     setupHeroMotion();
+    setupGamesModal();
     setupContactForm();
     setupCoverFallbacks(document);
 
