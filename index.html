@@ -27,7 +27,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@500;600;700&family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@500;600;700&family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
-  <link rel="stylesheet" href="./style.css?v=4">
+  <link rel="stylesheet" href="./style.css?v=3">
   <script>
     (() => {
       document.documentElement.classList.add('js');
@@ -83,6 +83,28 @@
           <a href="./stories.html" class="btn primary-btn"><span class="lang-en">Explore Stories</span><span class="lang-bn">গল্পগুলো দেখুন</span><span class="btn-arrow" aria-hidden="true">↗</span></a>
           <a href="#about" class="btn secondary-btn"><span class="lang-en">Discover POpen</span><span class="lang-bn">POpen সম্পর্কে জানুন</span><span class="btn-arrow" aria-hidden="true">→</span></a>
         </div>
+
+        <div class="hero-play-wrap">
+          <button type="button" class="play-games-btn" id="play-games-btn" aria-haspopup="dialog" aria-controls="games-modal">
+            <span class="play-games-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="#f3d678">
+                <path d="M16.5 6H7.5C4.46 6 2 8.46 2 11.5c0 2.13 1.22 4.02 3.05 4.91.57.28 1.25.09 1.59-.44l1.13-1.75c.2-.31.54-.5.91-.5h6.64c.37 0 .71.19.91.5l1.13 1.75c.34.53 1.02.72 1.59.44C20.78 15.52 22 13.63 22 11.5 22 8.46 19.54 6 16.5 6zM9 11.5H7.5V13H6v-1.5H4.5V10H6V8.5h1.5V10H9v1.5zm5.5-.5a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm2.5 2a1 1 0 1 1 0-2 1 1 0 0 1 0 2z"/>
+              </svg>
+            </span>
+            <span class="play-games-text">
+              <span class="lang-en">Play Games</span>
+              <span class="lang-bn">প্লে গেমস</span>
+            </span>
+            <span class="play-games-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#071226" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </span>
+          </button>
+        </div>
+
+
+        
         <div class="hero-signature" aria-hidden="true"><span></span><span>POpen</span></div>
       </div>
       <div class="hero-index" aria-hidden="true"><span>01</span><span class="hero-index-line"></span><span>PO / 26</span></div>
@@ -170,5 +192,28 @@
       <a href="#home" class="footer-top" aria-label="Back to top">↑</a>
     </div>
   </footer>
+
+  <!-- Play Games Launch Notice Modal -->
+  <div class="games-modal" id="games-modal" role="dialog" aria-modal="true" aria-labelledby="games-modal-title" hidden>
+    <div class="games-modal-card glass-card">
+      <p class="section-kicker">
+        <span class="lang-en">LAUNCH UPDATE</span>
+        <span class="lang-bn">লঞ্চ আপডেট</span>
+      </p>
+      <h2 id="games-modal-title" class="games-modal-title">
+        <span class="lang-en">Coming Soon</span>
+        <span class="lang-bn">শীঘ্রই আসছে</span>
+      </h2>
+      <p class="games-modal-text">
+        <span class="lang-en">The games can be played on G&#8209;POpen, a dedicated space built as part of POpen. G-POpen officially launches on 12th December 2026.</span>
+        <span class="lang-bn">গেমগুলো খেলা যাবে POpen-এরই একটি অংশ G&#8209;POpen-এ। আগামী ১২ই ডিসেম্বর, ২০২৬ তারিখে G-POpen লঞ্চ করা হবে।</span>
+      </p>
+      <button type="button" class="btn primary-btn games-modal-close" id="games-modal-close">
+        <span class="lang-en">Got it</span>
+        <span class="lang-bn">ঠিক আছে</span>
+      </button>
+    </div>
+  </div>
+
 </body>
 </html>
